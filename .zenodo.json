@@ -1,0 +1,27 @@
+{
+  "title": "MS-RCPSP-J30: Controlled multi-skill instances derived from PSPLIB J30, instance generator and data-preparation code",
+  "upload_type": "dataset",
+  "description": "<p>864 multi-skill resource-constrained project scheduling (MS-RCPSP) instances generated on the 480 PSPLIB J30 networks under controlled workforce scenarios (a baseline workforce for all 480 networks and a 2&times;2&times;2 design of workforce size, multi-skilling and proficiency heterogeneity on 48 networks), for a tri-objective model that minimises makespan, skill deficiency and workload imbalance.</p><p>The record contains the instances (JSON), the MATLAB code that generates them, maps the iMOPSE instances to the tri-objective model and evaluates the three objectives, and the per-instance results and statistical tests of all experiments of the related article. See README.md for details.</p>",
+  "creators": [
+    {
+      "name": "Öncü, Muhammed Ekrem",
+      "affiliation": "Gazi University"
+    },
+    {
+      "name": "Sönmez, Yusuf",
+      "affiliation": "Gazi University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "multi-skill project scheduling",
+    "MS-RCPSP",
+    "benchmark instances",
+    "multi-objective optimisation",
+    "workload balancing",
+    "skill deficiency",
+    "PSPLIB J30"
+  ],
+  "version": "2.0.0",
+  "language": "eng"
+}
